@@ -1,0 +1,9 @@
+---
+components:
+  - id: COMP-001
+    type: documentation
+    name: Project README
+    repo_relative_path: README.md
+    evidence:
+      - EVID-002
+    file_id: FILE-001

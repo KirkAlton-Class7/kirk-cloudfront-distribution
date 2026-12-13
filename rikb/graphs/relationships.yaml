@@ -1,0 +1,5 @@
+---
+relationships:
+  - source_id: REPO-001
+    relationship_type: contains
+    target_id: COMP-001

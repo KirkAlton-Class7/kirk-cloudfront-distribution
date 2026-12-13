@@ -1,0 +1,14 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 9aa823248386fddef688098dc478eb42549fce9c
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: documentation
+    version_or_commit: 9aa823248386fddef688098dc478eb42549fce9c
+    related_evidence:
+      - EVID-002
+    repo_relative_path: README.md
+    git_blob: d2b6e3c1da07249495d0c594898f6dd035b7c333

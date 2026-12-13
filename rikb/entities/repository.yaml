@@ -1,0 +1,19 @@
+---
+id: REPO-001
+type: repository
+name: kirk-cloudfront-distribution
+purpose: The first-pass source inventory establishes document collection.
+repository_type:
+  - document collection
+languages_by_file_extension:
+  HTML: 2
+  Markdown: 1
+source_commit: 9aa823248386fddef688098dc478eb42549fce9c
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity
